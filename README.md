@@ -2,6 +2,7 @@
 
 \A MCP server with playwright tools\
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/blackwhite084/playwright-plus-python-mcp)](https://archestra.ai/mcp-catalog/blackwhite084__playwright-plus-python-mcp)
 <a href="https://glama.ai/mcp/servers/c50bsocgzb"><img width="380" height="200" src="https://glama.ai/mcp/servers/c50bsocgzb/badge" alt="Playwright Server MCP server" /></a>
 
 ## Components
