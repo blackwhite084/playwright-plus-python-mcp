@@ -125,3 +125,8 @@ npx @modelcontextprotocol/inspector uv --directory C:\Users\YUNYING\Documents\pr
 
 
 Upon launching, the Inspector will display a URL that you can access in your browser to begin debugging.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/blackwhite084-playwright-plus-python-mcp).
+
